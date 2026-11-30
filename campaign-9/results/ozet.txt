@@ -1,0 +1,34 @@
+kayit: 91 | kabul: 91 | kural=sign: 91 | layout 3: 91 | n = 23: 91 | k9_ok: 91 | pstate 16: 91 | soe: 0 | pmu_live: 91
+olcut (e) -- tutarsiz / yanlis imaj / kabul edilmemis kayit idx: []
+birincil kumeden cikarilan idx (pstate != 16, on-kayitli): []
+
+kol        n | HUKUM soe mi(R0) lf(isaret) FIRE | p:q (cift, esitsiz) | p>q / q>p boot | kayma medyan [min..maks] | mu_fo medyan
+k9sym     40 |    0    7       0       0  |  417:499           | 11 / 28        | -12 [-67..43] | 7573
+k9asym    10 |    0    0       1       1  |  157:70            |  8 /  1        | 40 [-35..85] | 7457
+k9ev16    10 |    0    4       0       0  |  123:104           |  5 /  5        | 15 [-34..55] | 7535
+k9ev64    10 |    0    2       0       0  |  157:71            | 10 /  0        | 51 [4..118] | 7554
+k9ev256   10 |    0    1      10       9  |  222:7             | 10 /  0        | 203 [182..267] | 7580
+k9ev1024  10 |    0    1      10       9  |  230:0             | 10 /  0        | 768 [740..795] | 7699
+
+== ON-KAYITLI OLCUTLER ==
+  (a) SYM-NULL simetri: cift duzeyi 417:499, iki yonlu isaret p = 0.00741; egilimli boot 11/39 p>q, iki yonlu binom p = 0.00948 -> SAGLANMADI
+  (b) SYM-NULL hukumdeki isaret kurali (lf) <= 1/40: 0 -> SAGLANDI  (hukum FIRE: 0)
+  (c) mekanizma: ASYM-ZERO 157:70, tek yonlu p = 3.78e-09; ASYM vs SYM cift duzeyi Fisher iki yonlu p = 1.33e-10 -> SAGLANDI
+  (d) bagimsizlik (SYM-NULL, 20000 permutasyon): lag-1 T = 36 (null ort. -2.7) p = 0.179; runs = 461 (null ort. 479.4) p = 0.208; isaret x sira Fisher p = 6.1e-07 [239 178 / 203 296] -> SAGLANMADI
+  (e) her kayit tutarli, dogru imaj, v4 blogu sayaclarla birebir: SAGLANDI
+  SINIF: KISMI (mekanizma ve tutarlilik tamam; simetri, yanlis alarm ya da bagimsizlik olcutu kaldi)
+
+== IKINCIL (tanimlayici, olcut degil) ==
+  doz-yanit (simetrik yol): kol | lf | FIRE | Clopper-Pearson %95 (lf)
+    k9sym      0/40 |  0/40 | [0.00, 0.09]
+    k9ev16     0/10 |  0/10 | [0.00, 0.31]
+    k9ev64     0/10 |  0/10 | [0.00, 0.31]
+    k9ev256   10/10 |  9/10 | [0.69, 1.00]
+    k9ev1024  10/10 |  9/10 | [0.69, 1.00]
+  lf orani %50'yi gecen en kucuk doz: k9ev256
+  kaba isaret: SYM 449:470 (p = 0.509) | ASYM 177:53 (p = 8.52e-17) | kaba isaret raporu: SYM 0/40, ASYM 2/10
+  kontrol egilimi (K6-K8'de q > p): SYM-NULL q > p boot 28/39
+  tasma (mu_fo medyan): k9sym 7573, k9asym 7457, k9ev16 7535, k9ev64 7554, k9ev256 7580, k9ev1024 7699
+  sira bitleri dengesi (SYM-NULL, analiz edilen ciftler): 1 olan 445 / 920
+  isinma: kol=warmup kural=sign k9_ok=True lf=False fire=False p/q=12/11 mu_fo=7599 pstate=16
+  cikarilan kayitlar: []
