@@ -1,0 +1,2 @@
+62cdd20a4a2dc6ad420b70670fa8bab9  extp-vmm-k10-eq-image-x86_64-pc99
+a2baaf9b73eee16ee10cf459200e59d6  extp-vmm-k9-symnull-image-x86_64-pc99   (k10sym arm; reused unchanged from campaign 9)

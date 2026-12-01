@@ -1,0 +1,55 @@
+diff -ruN extp-vmm/CMakeLists.txt /root/sel4-work/projects/sel4test/apps/extp-vmm/CMakeLists.txt
+--- extp-vmm/CMakeLists.txt	2026-11-30 23:55:23.821518389 +0300
++++ /root/sel4-work/projects/sel4test/apps/extp-vmm/CMakeLists.txt	2026-12-01 12:55:54.888338433 +0300
+@@ -218,6 +218,14 @@
+     endif()
+     target_compile_definitions(extp-vmm PRIVATE EXTP_SYMMETRIC_PATH=1)
+ endif()
++# 2026-12-01: KAMPANYA-10. Simetrik null'da iki kosulun kosu-oncesi konsol mesaji birebir ayni.
++option(EXTP_EQUAL_RUNMSG "Campaign-10: identical pre-run console message for both conditions (symmetric null only)" OFF)
++if(EXTP_EQUAL_RUNMSG)
++    if(NOT EXTP_SYMMETRIC_PATH OR NOT EXTP_ZERO_EFFECT_ARM)
++        message(FATAL_ERROR "EXTP_EQUAL_RUNMSG requires EXTP_SYMMETRIC_PATH and EXTP_ZERO_EFFECT_ARM")
++    endif()
++    target_compile_definitions(extp-vmm PRIVATE EXTP_EQUAL_RUNMSG=1)
++endif()
+ 
+ set(EXTP_EVICT_LINES "" CACHE STRING "Campaign-6 narrow evict: flush only the first N 64-byte lines of the walk region")
+ if(EXTP_EVICT_LINES)
+diff -ruN extp-vmm/src/main.c /root/sel4-work/projects/sel4test/apps/extp-vmm/src/main.c
+--- extp-vmm/src/main.c	2026-11-30 23:55:23.821263875 +0300
++++ /root/sel4-work/projects/sel4test/apps/extp-vmm/src/main.c	2026-12-01 12:56:51.937641983 +0300
+@@ -825,7 +825,11 @@
+             exit_handler.intervention.target_reg     = EXTP_REG_R8;
+             exit_handler.intervention.override_value = 0;   /* ignored: identity */
+             exit_handler.intervention.identity       = 1;
++#if defined(EXTP_EQUAL_RUNMSG)
++            printf("[EXTp][RUN] run=%d (intervention path with x' = x)\n", run);   /* K10: iki kosulda ayni mesaj */
++#else
+             printf("[EXTp][SYM] run=%d T_orig (intervention path with x' = x)\n", run);
++#endif
+ #else
+             exit_handler.intervention.enabled        = 0;
+             exit_handler.intervention.after_event    = 0;
+@@ -871,7 +875,11 @@
+             exit_handler.intervention.target_reg     = EXTP_REG_R8;
+             exit_handler.intervention.override_value = 0;   /* ignored: identity */
+             exit_handler.intervention.identity       = 1;
++#if defined(EXTP_EQUAL_RUNMSG)
++            printf("[EXTp][RUN] run=%d (intervention path with x' = x)\n", run);   /* K10: iki kosulda ayni mesaj */
++#else
+             printf("[EXTp][ZERO-EFFECT] run=%d cond=1 (intervention path with x' = x; r8 unchanged)\n", run);
++#endif
+ #else
+             exit_handler.intervention.enabled        = 1;
+             exit_handler.intervention.after_event    = 1;  /* fire after Event 0 (1-indexed exit_count) */
+@@ -1363,6 +1371,9 @@
+                 k9f |= EXTP_K9_F_CTRL;
+ #endif
+                 if (k6_fine_ok) k9f |= EXTP_K9_F_FINE;
++#if defined(EXTP_EQUAL_RUNMSG)
++                k9f |= 0x20u;   /* EXTP_K9_F_EQMSG: K10 esit kosu mesaji */
++#endif
+ #if defined(EXTP_EVICT_LINES)
+                 { uint32_t l = (uint32_t)(EXTP_EVICT_LINES); while (l > 1u) { l >>= 1; k9d++; } }
+ #endif
