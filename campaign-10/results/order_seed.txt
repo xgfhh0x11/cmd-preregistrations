@@ -1,0 +1,1 @@
+5965490153965089257 python 3.12.3 random.Random(seed).shuffle per 4-block

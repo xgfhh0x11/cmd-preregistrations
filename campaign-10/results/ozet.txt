@@ -1,0 +1,12 @@
+kayit: 81 | kabul: 81 | kural=sign: 81 | k9_ok: 81 | pstate 16: 81
+olcut (e) tutarsiz / yanlis imaj idx: [] | cikarilan (pstate != 16): []
+k10eq   60 boot | lf 0 FIRE 0 | p:q 705:668 (iki yonlu p = 0.331) | sira dengeli theta = 0.5150 [0.4889, 0.5410] | tablo (402, 272, 303, 396) | once kosan daha cok 798/1373 (p = 1.9e-09)
+k10sym  20 boot | lf 0 FIRE 0 | p:q 223:234 (iki yonlu p = 0.64) | sira dengeli theta = 0.4882 [0.4434, 0.5330] | tablo (135, 93, 88, 141) | once kosan daha cok 276/457 (p = 1e-05)
+
+== ON-KAYITLI BIRINCIL OLCUT ==
+  k10eq sira dengeli theta = 0.5150, %95 [0.4889, 0.5410]; 0.5 icinde: True, 0.458 icinde: False -> DESTEKLENDI
+
+== IKINCIL (olcut degil) ==
+  k10sym (ayni oturum) theta = 0.4882 [0.4434, 0.5330]; fark eq - sym = 0.0268 [-0.0251, 0.0786]
+  keskin null testi (sira kontrollu, k10eq): Fisher p = 0.274
+  isinma: kol=warmup k9_flags=51 lf=False p/q=13/10 pstate=16
