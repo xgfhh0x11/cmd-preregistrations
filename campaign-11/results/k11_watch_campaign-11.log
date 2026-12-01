@@ -1,0 +1,307 @@
+18:48:03 watch start (OTO-REBOOT) camp=campaign-11 max=51 boot_id=6e229aef-09f1-4fd4-a496-68b0755720dc delay=15s hang=420s
+18:48:19 OTO-REBOOT gönderildi
+18:49:07 geri geldi boot_id=49347dbc-2ede-4109-83ba-13012e7ef78e armed=sel4-extp-k11-null → cycle
+18:49:08   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+18:49:08   REC idx=0 label=warmup accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=10 q=13 | kaba isaret=False (p=14 q=9) | v4 ok=True np=23 flags=115 doz=0 ord=3d17f5 sgn=279514 tie=000000 | mu_fo=7457 mu_fc=7440 | n=23 mode=85 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+18:49:08   next idx=1/50 entry=sel4-extp-k11-ev256 label=k11ev256
+18:49:08   {"armed": true}
+18:49:23 OTO-REBOOT gönderildi
+18:50:12 geri geldi boot_id=1427b7d2-9bc2-42e6-aae2-6b40661539d3 armed=sel4-extp-k11-ev256 → cycle
+18:50:12   {"accepted": true, "fire_cmd": true, "n": 23, "consumed": true}
+18:50:12   REC idx=1 label=k11ev256 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=True FIRE=True | isaret p=23 q=0 | kaba isaret=False (p=11 q=12) | v4 ok=True np=23 flags=117 doz=8 ord=64b1ee sgn=7fffff tie=000000 | mu_fo=7497 mu_fc=7752 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+18:50:12   next idx=2/50 entry=sel4-extp-k11-null label=k11null
+18:50:12   {"armed": true}
+18:50:27 OTO-REBOOT gönderildi
+18:51:16 geri geldi boot_id=5c1f3e92-3044-4053-970d-ff2567ba1537 armed=sel4-extp-k11-null → cycle
+18:51:16   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+18:51:16   REC idx=2 label=k11null accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=13 q=10 | kaba isaret=False (p=10 q=13) | v4 ok=True np=23 flags=115 doz=0 ord=1eea4c sgn=1ada67 tie=000000 | mu_fo=7470 mu_fc=7483 | n=23 mode=85 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+18:51:16   next idx=3/50 entry=sel4-extp-k11-null label=k11null
+18:51:16   {"armed": true}
+18:51:32 OTO-REBOOT gönderildi
+18:52:20 geri geldi boot_id=ab40b9d1-cd86-4eba-b2ab-152b0855ebe1 armed=sel4-extp-k11-null → cycle
+18:52:21   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+18:52:21   REC idx=3 label=k11null accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=14 q=9 | kaba isaret=False (p=15 q=8) | v4 ok=True np=23 flags=115 doz=0 ord=27d519 sgn=17979d tie=000000 | mu_fo=7448 mu_fc=7458 | n=23 mode=85 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+18:52:21   next idx=4/50 entry=sel4-extp-k11-ev64 label=k11ev64
+18:52:21   {"armed": true}
+18:52:36 OTO-REBOOT gönderildi
+18:53:25 geri geldi boot_id=709918b6-da5d-4555-b84f-fc8aeaf57488 armed=sel4-extp-k11-ev64 → cycle
+18:53:25   {"accepted": true, "fire_cmd": true, "n": 23, "consumed": true}
+18:53:25   REC idx=4 label=k11ev64 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=True FIRE=True | isaret p=20 q=3 | kaba isaret=False (p=7 q=16) | v4 ok=True np=23 flags=117 doz=6 ord=315df7 sgn=3b7fff tie=000000 | mu_fo=7506 mu_fc=7566 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+18:53:25   next idx=5/50 entry=sel4-extp-k11-ev1024 label=k11ev1024
+18:53:25   {"armed": true}
+18:53:40 OTO-REBOOT gönderildi
+18:54:29 geri geldi boot_id=a5834eb9-b14d-4711-800e-5c93a4d662f1 armed=sel4-extp-k11-ev1024 → cycle
+18:54:29   {"accepted": true, "fire_cmd": true, "n": 23, "consumed": true}
+18:54:29   REC idx=5 label=k11ev1024 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=True FIRE=True | isaret p=23 q=0 | kaba isaret=False (p=13 q=10) | v4 ok=True np=23 flags=117 doz=10 ord=05fc28 sgn=7fffff tie=000000 | mu_fo=7679 mu_fc=8460 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+18:54:29   next idx=6/50 entry=sel4-extp-k11-ev1024 label=k11ev1024
+18:54:29   {"armed": true}
+18:54:45 OTO-REBOOT gönderildi
+18:55:33 geri geldi boot_id=44149de0-2df9-48be-a42e-e8f27f565ab3 armed=sel4-extp-k11-ev1024 → cycle
+18:55:34   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+18:55:34   REC idx=6 label=k11ev1024 accepted=True rule=sign | HUKUM soe=False mi(R0)=True lf(isaret)=True FIRE=False | isaret p=23 q=0 | kaba isaret=False (p=14 q=9) | v4 ok=True np=23 flags=117 doz=10 ord=3b76fb sgn=7fffff tie=000000 | mu_fo=7550 mu_fc=8365 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+18:55:34   next idx=7/50 entry=sel4-extp-k11-ev256 label=k11ev256
+18:55:34   {"armed": true}
+18:55:49 OTO-REBOOT gönderildi
+18:56:38 geri geldi boot_id=2465ee1d-8811-46c6-9df2-4fe36d2cbd3d armed=sel4-extp-k11-ev256 → cycle
+18:56:38   {"accepted": true, "fire_cmd": true, "n": 23, "consumed": true}
+18:56:38   REC idx=7 label=k11ev256 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=True FIRE=True | isaret p=23 q=0 | kaba isaret=False (p=13 q=10) | v4 ok=True np=23 flags=117 doz=8 ord=63d0fc sgn=7fffff tie=000000 | mu_fo=7604 mu_fc=7829 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+18:56:38   next idx=8/50 entry=sel4-extp-k11-ev64 label=k11ev64
+18:56:38   {"armed": true}
+18:56:54 OTO-REBOOT gönderildi
+18:57:42 geri geldi boot_id=42176df1-f4b2-4781-be94-a471ca7c4f7b armed=sel4-extp-k11-ev64 → cycle
+18:57:43   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+18:57:43   REC idx=8 label=k11ev64 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=11 q=12 | kaba isaret=False (p=12 q=11) | v4 ok=True np=23 flags=117 doz=6 ord=216cf8 sgn=4a511f tie=000000 | mu_fo=7564 mu_fc=7562 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+18:57:43   next idx=9/50 entry=sel4-extp-k11-null label=k11null
+18:57:43   {"armed": true}
+18:57:58 OTO-REBOOT gönderildi
+18:58:47 geri geldi boot_id=b049a239-8345-40ed-ad5d-a8c2c80c6b91 armed=sel4-extp-k11-null → cycle
+18:58:47   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+18:58:47   REC idx=9 label=k11null accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=10 q=13 | kaba isaret=False (p=14 q=9) | v4 ok=True np=23 flags=115 doz=0 ord=69f5be sgn=54a383 tie=000000 | mu_fo=7493 mu_fc=7498 | n=23 mode=85 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+18:58:47   next idx=10/50 entry=sel4-extp-k11-null label=k11null
+18:58:47   {"armed": true}
+18:59:03 OTO-REBOOT gönderildi
+18:59:51 geri geldi boot_id=66289cfd-b476-4a05-92ef-7ae09a89acb8 armed=sel4-extp-k11-null → cycle
+18:59:52   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+18:59:52   REC idx=10 label=k11null accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=10 q=13 | kaba isaret=False (p=10 q=13) | v4 ok=True np=23 flags=115 doz=0 ord=010544 sgn=28d3d0 tie=000000 | mu_fo=7517 mu_fc=7500 | n=23 mode=85 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+18:59:52   next idx=11/50 entry=sel4-extp-k11-ev64 label=k11ev64
+18:59:52   {"armed": true}
+19:00:07 OTO-REBOOT gönderildi
+19:00:55 geri geldi boot_id=3178626c-2ebe-4e81-a03d-ae2c4093c130 armed=sel4-extp-k11-ev64 → cycle
+19:00:56   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+19:00:56   REC idx=11 label=k11ev64 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=17 q=6 | kaba isaret=False (p=11 q=12) | v4 ok=True np=23 flags=117 doz=6 ord=72f3a3 sgn=7c37ef tie=000000 | mu_fo=7590 mu_fc=7695 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:00:56   next idx=12/50 entry=sel4-extp-k11-null label=k11null
+19:00:56   {"armed": true}
+19:01:11 OTO-REBOOT gönderildi
+19:02:00 geri geldi boot_id=e7b9a380-0974-450b-af21-dfefdb8229b6 armed=sel4-extp-k11-null → cycle
+19:02:00   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+19:02:00   REC idx=12 label=k11null accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=9 q=14 | kaba isaret=False (p=10 q=13) | v4 ok=True np=23 flags=115 doz=0 ord=7b1226 sgn=20247e tie=000000 | mu_fo=7534 mu_fc=7519 | n=23 mode=85 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:02:00   next idx=13/50 entry=sel4-extp-k11-ev256 label=k11ev256
+19:02:00   {"armed": true}
+19:02:16 OTO-REBOOT gönderildi
+19:03:04 geri geldi boot_id=df4a4346-da39-4156-8e1b-7c3dfa8f6784 armed=sel4-extp-k11-ev256 → cycle
+19:03:05   {"accepted": true, "fire_cmd": true, "n": 23, "consumed": true}
+19:03:05   REC idx=13 label=k11ev256 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=True FIRE=True | isaret p=21 q=2 | kaba isaret=False (p=12 q=11) | v4 ok=True np=23 flags=117 doz=8 ord=42756f sgn=3ff7ff tie=000000 | mu_fo=7614 mu_fc=7816 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:03:05   next idx=14/50 entry=sel4-extp-k11-null label=k11null
+19:03:05   {"armed": true}
+19:03:20 OTO-REBOOT gönderildi
+19:04:09 geri geldi boot_id=3f1a67fb-965d-4c0a-ad52-29a6c4efc369 armed=sel4-extp-k11-null → cycle
+19:04:09   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+19:04:09   REC idx=14 label=k11null accepted=True rule=sign | HUKUM soe=False mi(R0)=True lf(isaret)=False FIRE=False | isaret p=7 q=16 | kaba isaret=False (p=14 q=9) | v4 ok=True np=23 flags=115 doz=0 ord=4eec39 sgn=255420 tie=000000 | mu_fo=7515 mu_fc=7505 | n=23 mode=85 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:04:09   next idx=15/50 entry=sel4-extp-k11-ev1024 label=k11ev1024
+19:04:09   {"armed": true}
+19:04:25 OTO-REBOOT gönderildi
+19:05:13 geri geldi boot_id=c6baa9f2-a359-4fea-94f8-5a8e69fb181c armed=sel4-extp-k11-ev1024 → cycle
+19:05:14   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+19:05:14   REC idx=15 label=k11ev1024 accepted=True rule=sign | HUKUM soe=False mi(R0)=True lf(isaret)=True FIRE=False | isaret p=23 q=0 | kaba isaret=False (p=12 q=11) | v4 ok=True np=23 flags=117 doz=10 ord=4c36d0 sgn=7fffff tie=000000 | mu_fo=7657 mu_fc=8427 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:05:14   next idx=16/50 entry=sel4-extp-k11-null label=k11null
+19:05:14   {"armed": true}
+19:05:29 OTO-REBOOT gönderildi
+19:06:18 geri geldi boot_id=f1950b86-d860-42da-afba-657b61312e12 armed=sel4-extp-k11-null → cycle
+19:06:18   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+19:06:18   REC idx=16 label=k11null accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=13 q=10 | kaba isaret=False (p=10 q=13) | v4 ok=True np=23 flags=115 doz=0 ord=6e3398 sgn=74679c tie=000000 | mu_fo=7487 mu_fc=7491 | n=23 mode=85 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:06:18   next idx=17/50 entry=sel4-extp-k11-ev256 label=k11ev256
+19:06:18   {"armed": true}
+19:06:34 OTO-REBOOT gönderildi
+19:07:22 geri geldi boot_id=15c2f7a9-d529-4916-80ca-1e324640dfd9 armed=sel4-extp-k11-ev256 → cycle
+19:07:23   {"accepted": true, "fire_cmd": true, "n": 23, "consumed": true}
+19:07:23   REC idx=17 label=k11ev256 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=True FIRE=True | isaret p=22 q=1 | kaba isaret=False (p=10 q=13) | v4 ok=True np=23 flags=117 doz=8 ord=309f56 sgn=7fbfff tie=000000 | mu_fo=7564 mu_fc=7782 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:07:23   next idx=18/50 entry=sel4-extp-k11-ev64 label=k11ev64
+19:07:23   {"armed": true}
+19:07:38 OTO-REBOOT gönderildi
+19:08:26 geri geldi boot_id=1fa9fd60-e795-4856-be44-d59fda93fb39 armed=sel4-extp-k11-ev64 → cycle
+19:08:27   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+19:08:27   REC idx=18 label=k11ev64 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=14 q=9 | kaba isaret=False (p=10 q=13) | v4 ok=True np=23 flags=117 doz=6 ord=18b3bd sgn=59dd1d tie=000000 | mu_fo=7543 mu_fc=7596 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:08:27   next idx=19/50 entry=sel4-extp-k11-ev1024 label=k11ev1024
+19:08:27   {"armed": true}
+19:08:42 OTO-REBOOT gönderildi
+19:09:31 geri geldi boot_id=228c4b65-0482-4304-a7fb-62d64fd256cf armed=sel4-extp-k11-ev1024 → cycle
+19:09:31   {"accepted": true, "fire_cmd": true, "n": 23, "consumed": true}
+19:09:31   REC idx=19 label=k11ev1024 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=True FIRE=True | isaret p=23 q=0 | kaba isaret=False (p=6 q=17) | v4 ok=True np=23 flags=117 doz=10 ord=6c8d8a sgn=7fffff tie=000000 | mu_fo=7664 mu_fc=8444 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:09:31   next idx=20/50 entry=sel4-extp-k11-null label=k11null
+19:09:31   {"armed": true}
+19:09:47 OTO-REBOOT gönderildi
+19:10:35 geri geldi boot_id=4ea53e03-d009-4938-9e87-bb03ef2a3cde armed=sel4-extp-k11-null → cycle
+19:10:36   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+19:10:36   REC idx=20 label=k11null accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=10 q=13 | kaba isaret=False (p=11 q=12) | v4 ok=True np=23 flags=115 doz=0 ord=6a21bf sgn=2204ef tie=000000 | mu_fo=7520 mu_fc=7501 | n=23 mode=85 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:10:36   next idx=21/50 entry=sel4-extp-k11-null label=k11null
+19:10:36   {"armed": true}
+19:10:51 OTO-REBOOT gönderildi
+19:11:40 geri geldi boot_id=d42dc80b-ffc2-48eb-a50d-5180f08aaf75 armed=sel4-extp-k11-null → cycle
+19:11:40   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+19:11:40   REC idx=21 label=k11null accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=13 q=10 | kaba isaret=False (p=12 q=11) | v4 ok=True np=23 flags=115 doz=0 ord=5d122c sgn=35e0bb tie=000000 | mu_fo=7501 mu_fc=7515 | n=23 mode=85 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:11:40   next idx=22/50 entry=sel4-extp-k11-null label=k11null
+19:11:40   {"armed": true}
+19:11:55 OTO-REBOOT gönderildi
+19:12:44 geri geldi boot_id=f7fd0e4b-34d4-493a-9390-2a808b42f2eb armed=sel4-extp-k11-null → cycle
+19:12:45   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+19:12:45   REC idx=22 label=k11null accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=11 q=12 | kaba isaret=False (p=13 q=10) | v4 ok=True np=23 flags=115 doz=0 ord=76107b sgn=6432cb tie=000000 | mu_fo=7497 mu_fc=7495 | n=23 mode=85 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:12:45   next idx=23/50 entry=sel4-extp-k11-ev1024 label=k11ev1024
+19:12:45   {"armed": true}
+19:13:00 OTO-REBOOT gönderildi
+19:13:48 geri geldi boot_id=254de52d-3d49-4537-a1e0-31fe44828c0a armed=sel4-extp-k11-ev1024 → cycle
+19:13:49   {"accepted": true, "fire_cmd": true, "n": 23, "consumed": true}
+19:13:49   REC idx=23 label=k11ev1024 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=True FIRE=True | isaret p=23 q=0 | kaba isaret=False (p=12 q=11) | v4 ok=True np=23 flags=117 doz=10 ord=5c7192 sgn=7fffff tie=000000 | mu_fo=7656 mu_fc=8408 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:13:49   next idx=24/50 entry=sel4-extp-k11-ev64 label=k11ev64
+19:13:49   {"armed": true}
+19:14:04 OTO-REBOOT gönderildi
+19:14:53 geri geldi boot_id=abbe41a4-299c-43f4-be9b-f7c8aae15311 armed=sel4-extp-k11-ev64 → cycle
+19:14:53   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+19:14:53   REC idx=24 label=k11ev64 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=15 q=8 | kaba isaret=False (p=9 q=14) | v4 ok=True np=23 flags=117 doz=6 ord=7dcf9c sgn=7dc717 tie=000000 | mu_fo=7575 mu_fc=7623 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:14:53   next idx=25/50 entry=sel4-extp-k11-ev256 label=k11ev256
+19:14:53   {"armed": true}
+19:15:09 OTO-REBOOT gönderildi
+19:15:57 geri geldi boot_id=8fc46cd1-b825-4236-8501-e9807f667536 armed=sel4-extp-k11-ev256 → cycle
+19:15:58   {"accepted": true, "fire_cmd": true, "n": 23, "consumed": true}
+19:15:58   REC idx=25 label=k11ev256 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=True FIRE=True | isaret p=23 q=0 | kaba isaret=False (p=12 q=11) | v4 ok=True np=23 flags=117 doz=8 ord=17f77b sgn=7fffff tie=000000 | mu_fo=7582 mu_fc=7804 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:15:58   next idx=26/50 entry=sel4-extp-k11-null label=k11null
+19:15:58   {"armed": true}
+19:16:13 OTO-REBOOT gönderildi
+19:17:02 geri geldi boot_id=04db8c98-ea11-4cd6-8cbb-8104a7cdf64c armed=sel4-extp-k11-null → cycle
+19:17:02   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+19:17:02   REC idx=26 label=k11null accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=10 q=13 | kaba isaret=False (p=14 q=9) | v4 ok=True np=23 flags=115 doz=0 ord=55a8c9 sgn=47a0c5 tie=000000 | mu_fo=7496 mu_fc=7496 | n=23 mode=85 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:17:02   next idx=27/50 entry=sel4-extp-k11-ev64 label=k11ev64
+19:17:02   {"armed": true}
+19:17:18 OTO-REBOOT gönderildi
+19:18:06 geri geldi boot_id=ec874b6d-131b-4a28-8f65-fbcbdd0a6b12 armed=sel4-extp-k11-ev64 → cycle
+19:18:07   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+19:18:07   REC idx=27 label=k11ev64 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=17 q=6 | kaba isaret=False (p=15 q=8) | v4 ok=True np=23 flags=117 doz=6 ord=5881dc sgn=5babfb tie=000000 | mu_fo=7558 mu_fc=7628 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:18:07   next idx=28/50 entry=sel4-extp-k11-ev256 label=k11ev256
+19:18:07   {"armed": true}
+19:18:22 OTO-REBOOT gönderildi
+19:19:11 geri geldi boot_id=0eec8550-0577-4e15-9d33-0063f6ddaf2f armed=sel4-extp-k11-ev256 → cycle
+19:19:11   {"accepted": true, "fire_cmd": true, "n": 23, "consumed": true}
+19:19:11   REC idx=28 label=k11ev256 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=True FIRE=True | isaret p=21 q=2 | kaba isaret=False (p=11 q=12) | v4 ok=True np=23 flags=117 doz=8 ord=6553d8 sgn=7bdfff tie=000000 | mu_fo=7639 mu_fc=7821 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:19:11   next idx=29/50 entry=sel4-extp-k11-null label=k11null
+19:19:11   {"armed": true}
+19:19:27 OTO-REBOOT gönderildi
+19:20:15 geri geldi boot_id=62961521-7e98-41d5-ae80-1e14c57e5f4a armed=sel4-extp-k11-null → cycle
+19:20:16   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+19:20:16   REC idx=29 label=k11null accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=12 q=11 | kaba isaret=False (p=16 q=7) | v4 ok=True np=23 flags=115 doz=0 ord=08f84d sgn=2b385d tie=000000 | mu_fo=7496 mu_fc=7528 | n=23 mode=85 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:20:16   next idx=30/50 entry=sel4-extp-k11-ev1024 label=k11ev1024
+19:20:16   {"armed": true}
+19:20:31 OTO-REBOOT gönderildi
+19:21:22 geri geldi boot_id=ad3903c1-8bba-4fe4-9b49-3dd06747cd39 armed=sel4-extp-k11-ev1024 → cycle
+19:21:23   {"accepted": true, "fire_cmd": true, "n": 23, "consumed": true}
+19:21:23   REC idx=30 label=k11ev1024 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=True FIRE=True | isaret p=23 q=0 | kaba isaret=False (p=11 q=12) | v4 ok=True np=23 flags=117 doz=10 ord=79f161 sgn=7fffff tie=000000 | mu_fo=7596 mu_fc=8467 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:21:23   next idx=31/50 entry=sel4-extp-k11-ev64 label=k11ev64
+19:21:23   {"armed": true}
+19:21:39 OTO-REBOOT gönderildi
+19:22:30 geri geldi boot_id=38e3c6f1-06df-4bc8-aa15-600f1e9442f6 armed=sel4-extp-k11-ev64 → cycle
+19:22:30   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+19:22:30   REC idx=31 label=k11ev64 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=17 q=6 | kaba isaret=False (p=9 q=14) | v4 ok=True np=23 flags=117 doz=6 ord=67b29c sgn=3aef7d tie=000000 | mu_fo=7587 mu_fc=7616 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:22:30   next idx=32/50 entry=sel4-extp-k11-null label=k11null
+19:22:30   {"armed": true}
+19:22:47 OTO-REBOOT gönderildi
+19:23:37 geri geldi boot_id=3cfc1829-4ba6-421b-92b8-fb3072b56525 armed=sel4-extp-k11-null → cycle
+19:23:38   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+19:23:38   REC idx=32 label=k11null accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=8 q=15 | kaba isaret=False (p=11 q=12) | v4 ok=True np=23 flags=115 doz=0 ord=3a6e4f sgn=388c03 tie=000000 | mu_fo=7489 mu_fc=7492 | n=23 mode=85 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:23:38   next idx=33/50 entry=sel4-extp-k11-ev1024 label=k11ev1024
+19:23:38   {"armed": true}
+19:23:54 OTO-REBOOT gönderildi
+19:24:45 geri geldi boot_id=a2edc00b-aeb6-49df-a8e4-f48d1fbb72eb armed=sel4-extp-k11-ev1024 → cycle
+19:24:46   {"accepted": true, "fire_cmd": true, "n": 23, "consumed": true}
+19:24:46   REC idx=33 label=k11ev1024 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=True FIRE=True | isaret p=23 q=0 | kaba isaret=False (p=11 q=12) | v4 ok=True np=23 flags=117 doz=10 ord=15d51e sgn=7fffff tie=000000 | mu_fo=7613 mu_fc=8413 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:24:46   next idx=34/50 entry=sel4-extp-k11-null label=k11null
+19:24:46   {"armed": true}
+19:25:02 OTO-REBOOT gönderildi
+19:25:53 geri geldi boot_id=57827a97-2ace-4c75-a520-650a1eb49d32 armed=sel4-extp-k11-null → cycle
+19:25:53   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+19:25:53   REC idx=34 label=k11null accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=12 q=11 | kaba isaret=False (p=9 q=14) | v4 ok=True np=23 flags=115 doz=0 ord=3d42bb sgn=4929ed tie=000000 | mu_fo=7486 mu_fc=7517 | n=23 mode=85 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:25:53   next idx=35/50 entry=sel4-extp-k11-ev256 label=k11ev256
+19:25:53   {"armed": true}
+19:26:10 OTO-REBOOT gönderildi
+19:27:00 geri geldi boot_id=bba85e32-36da-41f8-a9fa-9834f55ecd02 armed=sel4-extp-k11-ev256 → cycle
+19:27:01   {"accepted": true, "fire_cmd": true, "n": 23, "consumed": true}
+19:27:01   REC idx=35 label=k11ev256 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=True FIRE=True | isaret p=23 q=0 | kaba isaret=False (p=11 q=12) | v4 ok=True np=23 flags=117 doz=8 ord=62771e sgn=7fffff tie=000000 | mu_fo=7607 mu_fc=7849 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:27:01   next idx=36/50 entry=sel4-extp-k11-ev64 label=k11ev64
+19:27:01   {"armed": true}
+19:27:17 OTO-REBOOT gönderildi
+19:28:08 geri geldi boot_id=6bbd1d7c-3749-4d26-b0ef-5130f41a2f41 armed=sel4-extp-k11-ev64 → cycle
+19:28:09   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+19:28:09   REC idx=36 label=k11ev64 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=17 q=6 | kaba isaret=False (p=11 q=12) | v4 ok=True np=23 flags=117 doz=6 ord=4759d8 sgn=72f777 tie=000000 | mu_fo=7522 mu_fc=7581 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:28:09   next idx=37/50 entry=sel4-extp-k11-null label=k11null
+19:28:09   {"armed": true}
+19:28:25 OTO-REBOOT gönderildi
+19:29:16 geri geldi boot_id=d6ff76be-6219-4d5c-ad66-0307facf2b88 armed=sel4-extp-k11-null → cycle
+19:29:17   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+19:29:17   REC idx=37 label=k11null accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=8 q=15 | kaba isaret=False (p=12 q=11) | v4 ok=True np=23 flags=115 doz=0 ord=4510f0 sgn=3aa810 tie=000000 | mu_fo=7562 mu_fc=7497 | n=23 mode=85 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:29:17   next idx=38/50 entry=sel4-extp-k11-ev1024 label=k11ev1024
+19:29:17   {"armed": true}
+19:29:33 OTO-REBOOT gönderildi
+19:30:24 geri geldi boot_id=87ad96bb-c080-4247-b10a-2f8e534e4bb9 armed=sel4-extp-k11-ev1024 → cycle
+19:30:25   {"accepted": true, "fire_cmd": true, "n": 23, "consumed": true}
+19:30:25   REC idx=38 label=k11ev1024 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=True FIRE=True | isaret p=23 q=0 | kaba isaret=False (p=11 q=12) | v4 ok=True np=23 flags=117 doz=10 ord=02f6b5 sgn=7fffff tie=000000 | mu_fo=7646 mu_fc=8400 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:30:25   next idx=39/50 entry=sel4-extp-k11-ev256 label=k11ev256
+19:30:25   {"armed": true}
+19:30:41 OTO-REBOOT gönderildi
+19:31:32 geri geldi boot_id=d2f64b26-ef39-42e7-9a19-97cf4c782412 armed=sel4-extp-k11-ev256 → cycle
+19:31:33   {"accepted": true, "fire_cmd": true, "n": 23, "consumed": true}
+19:31:33   REC idx=39 label=k11ev256 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=True FIRE=True | isaret p=23 q=0 | kaba isaret=False (p=10 q=13) | v4 ok=True np=23 flags=117 doz=8 ord=5b1159 sgn=7fffff tie=000000 | mu_fo=7537 mu_fc=7768 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:31:33   next idx=40/50 entry=sel4-extp-k11-null label=k11null
+19:31:33   {"armed": true}
+19:31:49 OTO-REBOOT gönderildi
+19:32:40 geri geldi boot_id=f71cd1d9-db84-451b-9619-d3a30f8dfe4c armed=sel4-extp-k11-null → cycle
+19:32:41   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+19:32:41   REC idx=40 label=k11null accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=11 q=12 | kaba isaret=False (p=9 q=14) | v4 ok=True np=23 flags=115 doz=0 ord=07e320 sgn=458d1e tie=000000 | mu_fo=7477 mu_fc=7492 | n=23 mode=85 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:32:41   next idx=41/50 entry=sel4-extp-k11-null label=k11null
+19:32:41   {"armed": true}
+19:32:57 OTO-REBOOT gönderildi
+19:33:48 geri geldi boot_id=ef98f5dc-8b8f-48f9-a1b7-8ee2eba358a2 armed=sel4-extp-k11-null → cycle
+19:33:49   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+19:33:49   REC idx=41 label=k11null accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=10 q=13 | kaba isaret=False (p=9 q=14) | v4 ok=True np=23 flags=115 doz=0 ord=1bcb49 sgn=7151c8 tie=000000 | mu_fo=7507 mu_fc=7468 | n=23 mode=85 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:33:49   next idx=42/50 entry=sel4-extp-k11-ev256 label=k11ev256
+19:33:49   {"armed": true}
+19:34:05 OTO-REBOOT gönderildi
+19:34:56 geri geldi boot_id=9cee07ab-e693-479f-920d-fde40115f5a5 armed=sel4-extp-k11-ev256 → cycle
+19:34:57   {"accepted": true, "fire_cmd": true, "n": 23, "consumed": true}
+19:34:57   REC idx=42 label=k11ev256 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=True FIRE=True | isaret p=23 q=0 | kaba isaret=False (p=11 q=12) | v4 ok=True np=23 flags=117 doz=8 ord=34ef71 sgn=7fffff tie=000000 | mu_fo=7511 mu_fc=7763 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:34:57   next idx=43/50 entry=sel4-extp-k11-ev64 label=k11ev64
+19:34:57   {"armed": true}
+19:35:13 OTO-REBOOT gönderildi
+19:36:04 geri geldi boot_id=338d34d1-143a-46cf-b161-d6c8a5e0a21c armed=sel4-extp-k11-ev64 → cycle
+19:36:05   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+19:36:05   REC idx=43 label=k11ev64 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=19 q=4 | kaba isaret=False (p=11 q=12) | v4 ok=True np=23 flags=117 doz=6 ord=1733cf sgn=5ffed7 tie=000000 | mu_fo=7544 mu_fc=7624 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:36:05   next idx=44/50 entry=sel4-extp-k11-ev1024 label=k11ev1024
+19:36:05   {"armed": true}
+19:36:21 OTO-REBOOT gönderildi
+19:37:12 geri geldi boot_id=e333cf35-1d6d-412e-b6cb-8a0a4a667bec armed=sel4-extp-k11-ev1024 → cycle
+19:37:13   {"accepted": true, "fire_cmd": true, "n": 23, "consumed": true}
+19:37:13   REC idx=44 label=k11ev1024 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=True FIRE=True | isaret p=23 q=0 | kaba isaret=False (p=15 q=8) | v4 ok=True np=23 flags=117 doz=10 ord=39c7d9 sgn=7fffff tie=000000 | mu_fo=7621 mu_fc=8460 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:37:13   next idx=45/50 entry=sel4-extp-k11-null label=k11null
+19:37:13   {"armed": true}
+19:37:29 OTO-REBOOT gönderildi
+19:38:20 geri geldi boot_id=01ca3d65-0346-47fe-aa17-9d374eeb4814 armed=sel4-extp-k11-null → cycle
+19:38:21   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+19:38:21   REC idx=45 label=k11null accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=16 q=7 | kaba isaret=False (p=14 q=9) | v4 ok=True np=23 flags=115 doz=0 ord=359ad7 sgn=5f7379 tie=000000 | mu_fo=7395 mu_fc=7426 | n=23 mode=85 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:38:21   next idx=46/50 entry=sel4-extp-k11-ev256 label=k11ev256
+19:38:21   {"armed": true}
+19:38:37 OTO-REBOOT gönderildi
+19:39:28 geri geldi boot_id=e104aaee-49d6-40f3-9ca0-e561fbfe8b89 armed=sel4-extp-k11-ev256 → cycle
+19:39:29   {"accepted": true, "fire_cmd": true, "n": 23, "consumed": true}
+19:39:29   REC idx=46 label=k11ev256 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=True FIRE=True | isaret p=23 q=0 | kaba isaret=False (p=12 q=11) | v4 ok=True np=23 flags=117 doz=8 ord=6e69e2 sgn=7fffff tie=000000 | mu_fo=7535 mu_fc=7769 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:39:29   next idx=47/50 entry=sel4-extp-k11-null label=k11null
+19:39:29   {"armed": true}
+19:39:45 OTO-REBOOT gönderildi
+19:40:36 geri geldi boot_id=1b26085d-21a6-4f45-8d82-7ec25fdc7ea9 armed=sel4-extp-k11-null → cycle
+19:40:37   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+19:40:37   REC idx=47 label=k11null accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=15 q=8 | kaba isaret=False (p=9 q=14) | v4 ok=True np=23 flags=115 doz=0 ord=4112cf sgn=5eebca tie=000000 | mu_fo=7489 mu_fc=7546 | n=23 mode=85 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:40:37   next idx=48/50 entry=sel4-extp-k11-ev1024 label=k11ev1024
+19:40:37   {"armed": true}
+19:40:53 OTO-REBOOT gönderildi
+19:41:44 geri geldi boot_id=dd0daf9c-632d-40d7-a11e-88b294409b05 armed=sel4-extp-k11-ev1024 → cycle
+19:41:45   {"accepted": true, "fire_cmd": true, "n": 23, "consumed": true}
+19:41:45   REC idx=48 label=k11ev1024 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=True FIRE=True | isaret p=23 q=0 | kaba isaret=False (p=12 q=11) | v4 ok=True np=23 flags=117 doz=10 ord=228aa6 sgn=7fffff tie=000000 | mu_fo=7676 mu_fc=8436 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:41:45   next idx=49/50 entry=sel4-extp-k11-null label=k11null
+19:41:45   {"armed": true}
+19:42:01 OTO-REBOOT gönderildi
+19:42:52 geri geldi boot_id=972e8159-931b-4778-a8ff-9b391b6fa568 armed=sel4-extp-k11-null → cycle
+19:42:53   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+19:42:53   REC idx=49 label=k11null accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=14 q=9 | kaba isaret=False (p=6 q=17) | v4 ok=True np=23 flags=115 doz=0 ord=26c2a2 sgn=70eabb tie=000000 | mu_fo=7460 mu_fc=7507 | n=23 mode=85 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:42:53   next idx=50/50 entry=sel4-extp-k11-ev64 label=k11ev64
+19:42:53   {"armed": true}
+19:43:09 OTO-REBOOT gönderildi
+19:44:00 geri geldi boot_id=aef16b7c-05fd-4743-879b-5650330f2cf8 armed=sel4-extp-k11-ev64 → cycle
+19:44:01   {"accepted": true, "fire_cmd": false, "n": 23, "consumed": true}
+19:44:01   REC idx=50 label=k11ev64 accepted=True rule=sign | HUKUM soe=False mi(R0)=False lf(isaret)=False FIRE=False | isaret p=16 q=7 | kaba isaret=False (p=6 q=17) | v4 ok=True np=23 flags=117 doz=6 ord=71c950 sgn=7dcb57 tie=000000 | mu_fo=7503 mu_fc=7544 | n=23 mode=89 pmu_live=True freq=1.332 pstate=16 smi_pairs=0
+19:44:01   campaign-11 TAMAM: 51 kayıt, kol takılmadı
+19:44:02 51 kayıt → izleyici bitti

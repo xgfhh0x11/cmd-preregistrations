@@ -1,0 +1,17 @@
+kayit: 51 | kabul: 51 | kural=sign: 51 | k9_ok: 51 | pstate 16: 51
+olcut (e) tutarsiz / yanlis imaj idx: [] | cikarilan (pstate != 16): []
+k11null   20 boot | lf 0 FIRE 0 soe 0 mi 1 | p:q 226:234 (iki yonlu p = 0.744) | sira dengeli theta = 0.4924 [0.4471, 0.5377] | tablo (126, 100, 100, 134) | once kosan daha cok 260/460 (p = 0.0059)
+k11ev64   10 boot | lf 1 FIRE 1 soe 0 mi 0 | p:q 163:67 (iki yonlu p = 2.06e-10) | sira dengeli theta = 0.7024 [0.6430, 0.7618] | tablo (97, 31, 66, 36) | once kosan daha cok 133/230 (p = 0.021)
+k11ev256  10 boot | lf 10 FIRE 10 soe 0 mi 0 | p:q 225:5 (iki yonlu p = 6.08e-60) | sira dengeli theta = 0.9772 [0.9573, 0.9971] | tablo (129, 2, 96, 3) | once kosan daha cok 132/230 (p = 0.029)
+k11ev1024 10 boot | lf 10 FIRE 8 soe 0 mi 2 | p:q 230:0 (iki yonlu p = 1.16e-69) | sira dengeli theta = 1.0000 [1.0000, 1.0000] | tablo (119, 0, 111, 0) | once kosan daha cok 119/230 (p = 0.64)
+
+== ON-KAYITLI OLCUTLER ==
+  (a) null:   lf 0/20 -> True
+  (b) tespit: ev256 lf 10/10, ev1024 lf 10/10 -> True
+  (c) soe:    0 boot (tum kollar) -> True
+  SINIF: DESTEKLENDI
+
+== IKINCIL (olcut degil) ==
+  null icin lf oraninin tek yonlu %95 ust siniri (0 gozlem varsayimiyla): 13.9%
+  hukum (FIRE) / tutulan (lf var, FIRE yok): k11null 0/0, k11ev64 1/0, k11ev256 10/0, k11ev1024 8/2
+  isinma: kol=warmup k9_flags=115 lf=False p/q=10/13 pstate=16
