@@ -1,0 +1,94 @@
+diff -ruN extp-vmm/CMakeLists.txt /root/sel4-work/projects/sel4test/apps/extp-vmm/CMakeLists.txt
+--- extp-vmm/CMakeLists.txt	2026-12-01 12:55:54.888338433 +0300
++++ /root/sel4-work/projects/sel4test/apps/extp-vmm/CMakeLists.txt	2026-12-01 18:14:04.641572061 +0300
+@@ -221,11 +221,26 @@
+ # 2026-12-01: KAMPANYA-10. Simetrik null'da iki kosulun kosu-oncesi konsol mesaji birebir ayni.
+ option(EXTP_EQUAL_RUNMSG "Campaign-10: identical pre-run console message for both conditions (symmetric null only)" OFF)
+ if(EXTP_EQUAL_RUNMSG)
+-    if(NOT EXTP_SYMMETRIC_PATH OR NOT EXTP_ZERO_EFFECT_ARM)
+-        message(FATAL_ERROR "EXTP_EQUAL_RUNMSG requires EXTP_SYMMETRIC_PATH and EXTP_ZERO_EFFECT_ARM")
++    if(NOT EXTP_SYMMETRIC_PATH OR NOT (EXTP_ZERO_EFFECT_ARM OR EXTP_CACHE_EVICT_ARM))
++        message(FATAL_ERROR "EXTP_EQUAL_RUNMSG requires EXTP_SYMMETRIC_PATH and one of EXTP_ZERO_EFFECT_ARM, EXTP_CACHE_EVICT_ARM")
+     endif()
+     target_compile_definitions(extp-vmm PRIVATE EXTP_EQUAL_RUNMSG=1)
+ endif()
++# 2026-12-01: CAMPAIGN-11. soe also fires when a run's event count differs from the baseline's.
++option(EXTP_SOE_EXIT_COUNT "Campaign-11: soe compares exit counts as well as the common prefix" OFF)
++if(EXTP_SOE_EXIT_COUNT)
++    if(NOT EXTP_K9)
++        message(FATAL_ERROR "EXTP_SOE_EXIT_COUNT requires EXTP_K9")
++    endif()
++    target_compile_definitions(extp-vmm PRIVATE EXTP_SOE_EXIT_COUNT=1)
++endif()
++option(EXTP_SOE_COUNT_SELFTEST "Campaign-11 QEMU self-test: inject one exit-count mismatch (NOT a measurement image)" OFF)
++if(EXTP_SOE_COUNT_SELFTEST)
++    if(NOT EXTP_SOE_EXIT_COUNT OR NOT EXTP_QEMU_FUNCTIONAL_TEST)
++        message(FATAL_ERROR "EXTP_SOE_COUNT_SELFTEST requires EXTP_SOE_EXIT_COUNT and EXTP_QEMU_FUNCTIONAL_TEST")
++    endif()
++    target_compile_definitions(extp-vmm PRIVATE EXTP_SOE_COUNT_SELFTEST=1)
++endif()
+ 
+ set(EXTP_EVICT_LINES "" CACHE STRING "Campaign-6 narrow evict: flush only the first N 64-byte lines of the walk region")
+ if(EXTP_EVICT_LINES)
+diff -ruN extp-vmm/src/main.c /root/sel4-work/projects/sel4test/apps/extp-vmm/src/main.c
+--- extp-vmm/src/main.c	2026-12-01 12:56:51.937641983 +0300
++++ /root/sel4-work/projects/sel4test/apps/extp-vmm/src/main.c	2026-12-01 18:14:04.641324617 +0300
+@@ -531,6 +531,9 @@
+ 
+     float score_sum_weak   = 0.0f;
+     float score_sum_strong = 0.0f;
++#if defined(EXTP_SOE_EXIT_COUNT)
++    uint32_t soe_count_mismatch = 0;   /* K11: runs whose event count differs from the baseline's */
++#endif
+     uint32_t score_count = 0;
+ 
+     /* Timing jitter accumulators for cycle-level determinism analysis.
+@@ -865,7 +868,11 @@
+             exit_handler.intervention.override_value = 0;
+             exit_handler.intervention.identity       = 0;
+ #endif
++#if defined(EXTP_EQUAL_RUNMSG)
++            printf("[EXTp][RUN] run=%d (intervention path with x' = x)\n", run);   /* K11: same line as cond 0 */
++#else
+             printf("[EXTp][EVICT] run=%d cond=1 (EVICT ARM: no intervention; guest pages CLFLUSHed before PMU edge)\n", run);
++#endif
+ #elif defined(EXTP_ZERO_EFFECT_ARM)
+             /* 2026-10-20 sifir-etkili kol: mudahale yolu AYNEN kosar (ayni olay, ayni ekstra
+              * WriteRegisters IPC), ama r8 handler'in yazacagi degerde kalir (x' = x). Fark
+@@ -989,6 +996,15 @@
+         score_sum_weak   += det.weak;
+         score_sum_strong += det.strong;
+         score_count++;
++#if defined(EXTP_SOE_EXIT_COUNT)
++        {   /* K11: the score above covers the common prefix only; compare the counts too. */
++            uint32_t k11_cr = extp_buffer_count(&trace_buf);
++#if defined(EXTP_SOE_COUNT_SELFTEST)
++            if (run == 5) k11_cr += 1;   /* QEMU self-test only: injected mismatch */
++#endif
++            if (k11_cr != extp_buffer_count(&baseline_buf)) soe_count_mismatch++;
++        }
++#endif
+ 
+         /* Timing jitter: event2-event1 delta for this run.
+          * Sadece 2-event steady-state run'larında güvenli.
+@@ -1133,6 +1149,10 @@
+          * lf: decided on-box from the PMU surface when the MSR interface is
+          * live (EXTP_PMU_LF), else the fail-closed stub 0. */
+         int soe_fired = (score_count > 0) && (avg_strong < 1.0f);
++#if defined(EXTP_SOE_EXIT_COUNT)
++        if (soe_count_mismatch > 0) soe_fired = 1;
++        printf("[EXTp][K11] soe exit-count mismatches=%u soe=%d\n", soe_count_mismatch, soe_fired);
++#endif
+         int lf_fired  = EXTP_LF_STUB;
+         /* 2026-10-24: tani blogu B icin raporlar (karar bitlerine girmez) */
+         int lf_decided = 0; uint32_t lf_n = 0; uint64_t lf_sigma_q16 = 0, lf_mu_o = 0, lf_mu_c = 0;
+@@ -1374,6 +1394,9 @@
+ #if defined(EXTP_EQUAL_RUNMSG)
+                 k9f |= 0x20u;   /* EXTP_K9_F_EQMSG: K10 esit kosu mesaji */
+ #endif
++#if defined(EXTP_SOE_EXIT_COUNT)
++                k9f |= 0x40u;   /* EXTP_K9_F_SOECNT: K11 soe checks the exit count */
++#endif
+ #if defined(EXTP_EVICT_LINES)
+                 { uint32_t l = (uint32_t)(EXTP_EVICT_LINES); while (l > 1u) { l >>= 1; k9d++; } }
+ #endif

@@ -6,6 +6,7 @@ Files are not edited after the first boot. Corrections, if any, are new commits 
 
 | Folder | Content |
 |---|---|
+| `campaign-11/` | `preregistration-kampanya-11.md` (question, criteria, image md5s, script hashes; Turkish), `k11_analiz.py`, `k11-source.patch` (eviction arms with equal console output; exit-count check in `soe`), `image-md5sums.txt`, `script-sha256sums.txt` |
 | `campaign-10/` | `preregistration-kampanya-10.md` (hypothesis, criterion, image md5s, script hashes; Turkish), `k10_analiz.py`, `k10-source.patch` (the source change tested), `image-md5sums.txt`, `script-sha256sums.txt` |
 | `campaign-9/` | `preregistration-kampanya-9.md` (criteria, layout, image md5s, script hashes; Turkish), `design-kampanya-9.md` (design; Turkish), `k9_analiz.py` (analysis script written before the run), `image-md5sums.txt`, `script-sha256sums.txt` |
 
