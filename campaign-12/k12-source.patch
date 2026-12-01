@@ -1,0 +1,63 @@
+diff -ruN extp-vmm/CMakeLists.txt /root/sel4-work/projects/sel4test/apps/extp-vmm/CMakeLists.txt
+--- extp-vmm/CMakeLists.txt	2026-12-01 18:14:04.641572061 +0300
++++ /root/sel4-work/projects/sel4test/apps/extp-vmm/CMakeLists.txt	2026-12-01 22:26:15.923572904 +0300
+@@ -250,5 +250,17 @@
+     target_compile_definitions(extp-vmm PRIVATE EXTP_EVICT_LINES=${EXTP_EVICT_LINES})
+ endif()
+ 
++# 2026-12-02: CAMPAIGN-12. Layout variants of the null image (padding in .text and .data; id in the v4 dose byte).
++set(EXTP_LAYOUT_ID "" CACHE STRING "Campaign-12 layout variant id (1..15); null image only")
++set(EXTP_LAYOUT_PAD_TEXT "" CACHE STRING "Campaign-12: bytes of NOP padding in .text")
++set(EXTP_LAYOUT_PAD_DATA "" CACHE STRING "Campaign-12: bytes of initialised padding in .data")
++if(EXTP_LAYOUT_ID)
++    if(NOT EXTP_SOE_EXIT_COUNT OR NOT EXTP_ZERO_EFFECT_ARM OR EXTP_CACHE_EVICT_ARM OR NOT EXTP_LAYOUT_PAD_TEXT OR NOT EXTP_LAYOUT_PAD_DATA)
++        message(FATAL_ERROR "EXTP_LAYOUT_ID requires the campaign-11 null configuration and both pad sizes")
++    endif()
++    target_compile_definitions(extp-vmm PRIVATE EXTP_LAYOUT_ID=${EXTP_LAYOUT_ID}
++        EXTP_LAYOUT_PAD_TEXT=${EXTP_LAYOUT_PAD_TEXT} EXTP_LAYOUT_PAD_DATA=${EXTP_LAYOUT_PAD_DATA})
++endif()
++
+ include(rootserver)
+ DeclareRootserver(extp-vmm)
+diff -ruN extp-vmm/src/main.c /root/sel4-work/projects/sel4test/apps/extp-vmm/src/main.c
+--- extp-vmm/src/main.c	2026-12-01 18:14:04.641324617 +0300
++++ /root/sel4-work/projects/sel4test/apps/extp-vmm/src/main.c	2026-12-01 22:26:15.923315378 +0300
+@@ -284,12 +284,28 @@
+     while (1) { seL4_Yield(); }
+ }
+ 
++#if defined(EXTP_LAYOUT_ID)
++/* K12: layout variant of the null image. Padding only; touched once at start-up, before any run. */
++static volatile unsigned char extp_layout_pad_data[EXTP_LAYOUT_PAD_DATA] = {1};
++#define EXTP_K12_STR2(x) #x
++#define EXTP_K12_STR(x) EXTP_K12_STR2(x)
++static __attribute__((noinline)) void extp_layout_pad_text(void) {
++    __asm__ __volatile__("jmp 1f\n.skip " EXTP_K12_STR(EXTP_LAYOUT_PAD_TEXT) ", 0x90\n1:");
++}
++#endif
++
+ int main(void) {
+     printf("=====================================\n");
+     printf("  EXTp VMM v0.1 - seL4 x86 VT-x    \n");
+     printf("  Deterministic Exploit Trace Replay \n");
+     printf("=====================================\n\n");
+ 
++#if defined(EXTP_LAYOUT_ID)
++    extp_layout_pad_text();
++    extp_layout_pad_data[0] = (unsigned char)(EXTP_LAYOUT_ID);
++    printf("[EXTp][K12] layout id=%d pad_text=%d pad_data=%d\n",
++           (int)(EXTP_LAYOUT_ID), (int)(EXTP_LAYOUT_PAD_TEXT), (int)(EXTP_LAYOUT_PAD_DATA));
++#endif
+     seL4_BootInfo *bi = sel4runtime_bootinfo();
+     ZF_LOGF_IF(!bi, "No bootinfo");
+ 
+@@ -1400,6 +1416,9 @@
+ #if defined(EXTP_EVICT_LINES)
+                 { uint32_t l = (uint32_t)(EXTP_EVICT_LINES); while (l > 1u) { l >>= 1; k9d++; } }
+ #endif
++#if defined(EXTP_LAYOUT_ID)
++                k9d = (uint8_t)(EXTP_LAYOUT_ID);   /* K12: null image; the dose byte carries the layout variant id */
++#endif
+                 extp_k9_pack(k6_fo, k6_fc, k6_to, k6_tc, k9_pj, k6_np, extp_swapmask, k9f, k9d, k9b);
+                 for (uint32_t b = 0; b < EXTP_K9_LEN; b++) extp_cmos_hi_write((uint8_t)(EXTP_K9_BASE + b), k9b[b]);
+                 printf("[EXTp][K9] v4 np=%u flags=0x%02x dose_log2=%u ord=%02x%02x%02x sgn_f=%02x%02x%02x tie_f=%02x%02x%02x sgn_t=%02x%02x%02x -> CMOS hi 0xA0-0xAF\n",
