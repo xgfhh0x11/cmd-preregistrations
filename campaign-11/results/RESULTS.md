@@ -25,6 +25,7 @@ Run: 2026-12-01 18:49–19:44 (UTC+3), 51/51 records accepted, no warning, no ha
 - Twenty null boots bound the per-boot false-fire rate of the sign rule only below 13.9 % (one-sided 95 %).
   This null image is a different binary from campaign 10's; the two nulls are not pooled.
 - The order effect is present in the null arm (first run of a pair misses more: 260 of 460 untied pairs, p = 0.0059).
-- Order bits over all recorded pairs: 604 of 1 150 (two-sided p = 0.09); the order words differ in every boot.
+- Order bits: 604 of 1 150 over the 50 measured boots (two-sided p = 0.09); 619 of 1 173 with the warm-up boot,
+  the basis used for campaigns 9 and 10 (p = 0.06). The order words differ in every boot.
 - The eviction is constructed by the VMM. The result says that the final instrument sees a constructed
   divergence and is silent without one; it is not a channel finding.
