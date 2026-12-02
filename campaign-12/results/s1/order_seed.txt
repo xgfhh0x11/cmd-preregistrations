@@ -1,0 +1,1 @@
+6071027243935259720 python 3.12.3 random.Random(seed).shuffle per 7-block

@@ -1,0 +1,37 @@
+oturum: 3 | kayit: [71, 71, 71] | kabul: 213 | kural=sign: 213 | k9_ok: 213 | pstate 16: 213
+olcut (e) tutarsiz / yanlis imaj (oturum, idx): [] | cikarilan (pstate != 16): [] | uc oturum tam: True
+k11null       90 boot | lf 0 FIRE 0 soe 0 mi 6 R0-ince 30 | p:q 994:1069 (iki yonlu p = 0.103) | sira dengeli theta = 0.4809 [0.4595, 0.5024] | once kosan daha cok 1133/2063 (p = 8.6e-06)
+k12L1         30 boot | lf 0 FIRE 0 soe 0 mi 4 R0-ince 12 | p:q 354:335 (iki yonlu p = 0.493) | sira dengeli theta = 0.5130 [0.4756, 0.5504] | once kosan daha cok 353/689 (p = 0.54)
+k12L2         30 boot | lf 0 FIRE 0 soe 0 mi 3 R0-ince 2 | p:q 335:352 (iki yonlu p = 0.542) | sira dengeli theta = 0.4873 [0.4499, 0.5247] | once kosan daha cok 337/687 (p = 0.65)
+k12L3         30 boot | lf 0 FIRE 0 soe 0 mi 6 R0-ince 8 | p:q 315:373 (iki yonlu p = 0.0297) | sira dengeli theta = 0.4595 [0.4224, 0.4965] | once kosan daha cok 383/688 (p = 0.0033)
+k12L4         30 boot | lf 0 FIRE 0 soe 0 mi 3 R0-ince 7 | p:q 339:351 (iki yonlu p = 0.675) | sira dengeli theta = 0.4893 [0.4522, 0.5264] | once kosan daha cok 381/690 (p = 0.0068)
+varyantlar   120 boot | lf 0 FIRE 0 soe 0 mi 16 R0-ince 29 | p:q 1343:1411 (iki yonlu p = 0.202) | sira dengeli theta = 0.4874 [0.4687, 0.5060] | once kosan daha cok 1454/2754 (p = 0.0035)
+bes imaj     210 boot | lf 0 FIRE 0 soe 0 mi 22 R0-ince 59 | p:q 2337:2480 (iki yonlu p = 0.0407) | sira dengeli theta = 0.4847 [0.4706, 0.4987] | once kosan daha cok 2587/4817 (p = 2.9e-07)
+
+== ON-KAYITLI OLCUTLER ==
+  (a) ayni imaj:   k11null lf 0/90 -> True
+  (b) yerlesimler: k12L1..L4 lf 0/120 -> True
+  (c) egilim:      Cochran Q = 4.180 (sd 4, p = 0.382); bes imaj theta = 0.4847 [0.4706, 0.4987] -> True
+  (d) soe:         0 boot -> True
+  SINIF: DESTEKLENDI
+
+== IKINCIL (olcut degil) ==
+  bes imaj theta araligi 0.5'i iceriyor mu: False
+  lf oraninin tek yonlu %95 ust siniri (0 gozlem varsayimiyla): k11null bu kampanya (90 boot) 3.3%; K11'in 20 null boot'u ile (110) 2.7%; bes imaj birlikte (210) 1.4%
+  oturum bazinda k11null : s1 30 boot lf 0 theta 0.493 | s2 30 boot lf 0 theta 0.458 | s3 30 boot lf 0 theta 0.492
+  oturum bazinda k12L1   : s1 10 boot lf 0 theta 0.512 | s2 10 boot lf 0 theta 0.532 | s3 10 boot lf 0 theta 0.494
+  oturum bazinda k12L2   : s1 10 boot lf 0 theta 0.498 | s2 10 boot lf 0 theta 0.478 | s3 10 boot lf 0 theta 0.479
+  oturum bazinda k12L3   : s1 10 boot lf 0 theta 0.486 | s2 10 boot lf 0 theta 0.457 | s3 10 boot lf 0 theta 0.433
+  oturum bazinda k12L4   : s1 10 boot lf 0 theta 0.442 | s2 10 boot lf 0 theta 0.533 | s3 10 boot lf 0 theta 0.491
+  k11null oturumlar arasi: Cochran Q = 2.240 (sd 2, p = 0.326)
+  R0 ince cumle (esikli, rapor), imaj basina ates: [30, 12, 2, 8, 7] / [90, 30, 30, 30, 30]; homojenlik permutasyon p = 0.0317
+  MI cumlesi, imaj basina ates: [6, 4, 3, 6, 3] / [90, 30, 30, 30, 30]; homojenlik permutasyon p = 0.355
+  boot-kumeli %95 aralik (2000 yeniden ornekleme) k11null  : [0.4573, 0.5048]
+  boot-kumeli %95 aralik (2000 yeniden ornekleme) k12L1    : [0.4778, 0.5453]
+  boot-kumeli %95 aralik (2000 yeniden ornekleme) k12L2    : [0.4508, 0.5215]
+  boot-kumeli %95 aralik (2000 yeniden ornekleme) k12L3    : [0.4279, 0.4919]
+  boot-kumeli %95 aralik (2000 yeniden ornekleme) k12L4    : [0.4468, 0.5296]
+  boot-kumeli %95 aralik (2000 yeniden ornekleme) bes imaj : [0.4703, 0.4996]
+  isinma s1: kol=warmup k9_flags=115 doz=0 lf=False p/q=15/8 pstate=16
+  isinma s2: kol=warmup k9_flags=115 doz=0 lf=False p/q=11/12 pstate=16
+  isinma s3: kol=warmup k9_flags=115 doz=0 lf=False p/q=7/16 pstate=16
